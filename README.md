@@ -103,26 +103,6 @@ chmod +x build.sh
 ./build.sh
 ```
 
-### Compilação com Makefile
-
-O projeto também disponibiliza um Makefile com comandos para facilitar o desenvolvimento:
-
-```bash
-make compile
-```
-
-Para executar a versão compilada:
-
-```bash
-make run
-```
-
-Para limpar os arquivos gerados:
-
-```bash
-make clean
-```
-
 ## 🧠 Conceitos aplicados
 
 Durante o desenvolvimento, foram utilizados conceitos importantes da programação:
