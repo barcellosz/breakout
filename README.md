@@ -16,8 +16,7 @@ Destrua os blocos, acumule pontos e tente alcançar a maior pontuação!
     com o auxílio da biblioteca Raylib.
 
     O objetivo é controlar uma plataforma para rebater uma bolinha e destruir todos os blocos presentes
-    na tela,
-    acumulando pontos e evitando perder todas as vidas.
+    na tela, acumulando pontos e evitando perder todas as vidas.
 
     O projeto foi desenvolvido com foco na aplicação prática de conceitos de programação, 
     organização de código e desenvolvimento de jogos.
