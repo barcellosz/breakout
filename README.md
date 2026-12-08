@@ -12,13 +12,15 @@ Destrua os blocos, acumule pontos e tente alcançar a maior pontuação!
 
 ## 👾 Sobre o projeto
 
-    O Breakout é um jogo inspirado no clássico arcade de mesmo nome, desenvolvido em linguagem C com o auxílio da biblioteca Raylib.
+    O Breakout é um jogo inspirado no clássico arcade de mesmo nome, desenvolvido em linguagem C 
+    com o auxílio da biblioteca Raylib.
 
-    O objetivo é controlar uma plataforma para rebater uma bolinha e destruir todos os blocos presentes na tela,
+    O objetivo é controlar uma plataforma para rebater uma bolinha e destruir todos os blocos presentes
+    na tela,
     acumulando pontos e evitando perder todas as vidas.
 
-    O projeto foi desenvolvido com foco na aplicação prática de conceitos de programação, organização de código
-    e desenvolvimento de jogos.
+    O projeto foi desenvolvido com foco na aplicação prática de conceitos de programação, 
+    organização de código e desenvolvimento de jogos.
 
 ## ✨ Funcionalidades
 
@@ -129,11 +131,13 @@ Limpar arquivos compilados
 
 ## 👨‍💻 Desenvolvedor
 
-<div align="center">
-
-Lucas Barcellos
+#### Lucas Barcellos
 
 Estudante de Ciência da Computação no IFSP, interessado em desenvolvimento de software e em aprimorar continuamente meus conhecimentos em programação.
+
+⭐ Se você gostou do projeto, considere deixar uma estrela no repositório!
+
+<div align="center">
 
 <a href="https://github.com/barcellosz">
   <img src="https://img.shields.io/badge/GitHub-barcellosz-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -142,7 +146,5 @@ Estudante de Ciência da Computação no IFSP, interessado em desenvolvimento de
 <a href="https://www.linkedin.com/in/lucas-barcellos-dos-santos-bba83a406/">
   <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Barcellos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-
-<br/><br/>
 
 </div>
