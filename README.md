@@ -1,56 +1,65 @@
-# README
+# 🎮 BREAKOUT
 
-# 🎮 Breakout
+<div align="center">
 
-Um jogo inspirado no clássico **Breakout**, desenvolvido em linguagem C utilizando a biblioteca [Raylib](https://www.raylib.com/). O objetivo é controlar uma plataforma, rebater uma bolinha e destruir todos os blocos da tela sem perder todas as vidas.
+Um clássico dos jogos de arcade desenvolvido em C
 
----
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" /> <img src="https://img.shields.io/badge/Raylib-000000?style=for-the-badge&logo=raylib&logoColor=white" /> <img src="https://img.shields.io/badge/Status-Concluído-2563EB?style=for-the-badge" />
 
-## 🕹️ Sobre o projeto
+Destrua os blocos, acumule pontos e tente alcançar a maior pontuação!
 
-O Breakout é um projeto desenvolvido para praticar conceitos de programação em C, lógica de jogos, detecção de colisões e manipulação de elementos gráficos.
+</div>
 
-Durante a partida, o jogador deve movimentar a plataforma para rebater a bolinha e atingir os blocos distribuídos pela tela. Cada bloco destruído contribui para a pontuação, e alguns possuem características especiais.
+## 👾 Sobre o projeto
+
+    O Breakout é um jogo inspirado no clássico arcade de mesmo nome, desenvolvido em linguagem C com o auxílio da biblioteca Raylib.
+
+    O objetivo é controlar uma plataforma para rebater uma bolinha e destruir todos os blocos presentes na tela,
+    acumulando pontos e evitando perder todas as vidas.
+
+    O projeto foi desenvolvido com foco na aplicação prática de conceitos de programação, organização de código
+    e desenvolvimento de jogos.
 
 ## ✨ Funcionalidades
 
-- 🎯 Destruição de blocos por meio de colisões.
-- 🏓 Movimentação da plataforma controlada pelo jogador.
-- ❤️ Sistema de vidas, com três vidas iniciais.
-- 🏆 Sistema de pontuação.
-- 🎨 Blocos com diferentes cores e características.
-- ⚡ Power-up que aumenta temporariamente o tamanho da plataforma.
-- 🚀 Aumento progressivo da velocidade da bolinha conforme a pontuação.
-- 🥇 Tela de vitória ao destruir todos os blocos.
-- 💔 Tela de derrota ao perder todas as vidas.
+    🎯 Destruição de blocos
+    🏓 Movimentação
+    ❤️ Sistema de vidas
+    🏆 Pontuação
+    ⚡ Power-up
+    🚀 Dificuldade progressiva
+    🥇 Vitória e derrota
 
 ## 🎮 Controles
 
-| Tecla | Ação |
-|:---:|---|
-| ⬅️ Seta esquerda | Movimentar a plataforma para a esquerda |
-| ➡️ Seta direita | Movimentar a plataforma para a direita |
-| Espaço | Iniciar a partida ou continuar após perder uma vida |
+<div align="center">
 
-## 🛠️ Tecnologias utilizadas
+⬅️ Movimentar para a esquerda
 
-- **C** — Linguagem utilizada no desenvolvimento.
-- **Raylib** — Biblioteca gráfica para criação e gerenciamento do jogo.
-- **GCC** — Compilador utilizado para gerar o executável.
-- **Makefile** — Automação do processo de compilação.
+➡️ Movimentar para a direita
+
+[SPACE] Iniciar ou continuar a partida
+
+</div>
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=c,git,github" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Raylib-00599C?style=flat-square" /> <img src="https://img.shields.io/badge/Makefile-2563EB?style=flat-square" />
+
+</div>
 
 ## 📂 Estrutura do projeto
 
-```text
 breakout/
 │
 ├── src/
 │   ├── include/
-│   │   ├── Alvo.h
-│   │   ├── Bolinha.h
-│   │   ├── GameWorld.h
-│   │   └── Jogador.h
-│   │
 │   ├── Alvo.c
 │   ├── Bolinha.c
 │   ├── GameWindow.c
@@ -73,59 +82,67 @@ breakout/
 ├── Makefile
 ├── build.sh
 ├── build.bat
-└── README.md
-```
+├── build.ps1
+└── buildMacOS.sh
 
 ## ⚙️ Como executar
 
-### Pré-requisitos
+#### Pré-requisitos
 
-- GCC (ou compilador compatível).
-- Biblioteca Raylib.
-- GNU Make (para utilizar o Makefile).
+    Compilador GCC.
+    Biblioteca Raylib.
+    GNU Make (opcional).
 
-### Windows
+#### Windows
 
-Com o MinGW-w64 instalado e configurado, abra o terminal na pasta do projeto e execute:
+Com o ambiente MinGW-w64 configurado, execute:
 
-```bash
-./build.bat
-```
+    ./build.bat
 
-Também é possível executar o arquivo `breakout.exe`, caso já esteja compilado.
+Também é possível utilizar:
 
-### Linux
+    make compile
+    make run
 
-Abra o terminal na pasta do projeto e execute:
+#### Linux
 
-```bash
-chmod +x build.sh
-./build.sh
-```
+Execute os seguintes comandos no terminal:
 
-## 🧠 Conceitos aplicados
+    chmod +x build.sh
+    ./build.sh
 
-Durante o desenvolvimento, foram utilizados conceitos importantes da programação:
+Limpar arquivos compilados
 
-- Programação estruturada em linguagem C.
-- Organização do código em arquivos `.c` e `.h`.
-- Estruturas (`struct`) para representar os elementos do jogo.
-- Alocação dinâmica de memória.
-- Detecção e resolução de colisões.
-- Manipulação de vetores e coordenadas.
-- Controle de estados do jogo.
-- Atualização de elementos utilizando delta time.
+    make clean
 
----
+## 🧠 Conhecimentos aplicados
+
+    Programação estruturada em C.
+    Organização modular com arquivos .c e .h.
+    Estruturas de dados (struct).
+    Alocação dinâmica de memória.
+    Detecção e tratamento de colisões.
+    Manipulação de coordenadas e vetores.
+    Controle de estados de jogo.
+    Utilização de delta time.
+    Desenvolvimento de interfaces gráficas com Raylib.
 
 ## 👨‍💻 Desenvolvedor
 
-**Lucas Barcellos**
+<div align="center">
+
+Lucas Barcellos
 
 Estudante de Ciência da Computação no IFSP, interessado em desenvolvimento de software e em aprimorar continuamente meus conhecimentos em programação.
 
-📌 [GitHub](https://github.com/barcellosz)
+<a href="https://github.com/barcellosz">
+  <img src="https://img.shields.io/badge/GitHub-barcellosz-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
----
+<a href="https://www.linkedin.com/in/lucas-barcellos-dos-santos-bba83a406/">
+  <img src="https://img.shields.io/badge/LinkedIn-Lucas%20Barcellos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-⭐ Se você gostou do projeto, considere deixar uma estrela no repositório!
+<br/><br/>
+
+</div>
